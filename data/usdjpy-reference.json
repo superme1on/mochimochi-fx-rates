@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T22:43:47Z",
+  "checked_at": "2026-12-30T22:47:39Z",
   "base": "USD",
   "quote": "JPY",
-  "rate": 162.79,
-  "rate_date": "2026-12-29",
+  "rate": 162.53,
+  "rate_date": "2026-12-30",
   "source": "European Central Bank via Frankfurter"
 }
